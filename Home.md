@@ -23,7 +23,7 @@ git push origin --delete remoteBranchName
       - ```git checkout master```
       - ```git merge devBranch```
 
-## Git Software
+### Git Software
   - Great software for visualizing the **Git Process** along with commit history and created branches
     - https://github.com/gitextensions/gitextensions
       ![image](https://user-images.githubusercontent.com/86573387/188340401-ccca7370-88f5-4a8d-913b-5cdb24eddb20.png)
