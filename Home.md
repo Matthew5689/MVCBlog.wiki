@@ -15,3 +15,11 @@ git branch -d localBranchName
 git push origin --delete remoteBranchName
 ```
 
+  - Merging changes in branch to master branch using these steps
+    - In the **Windows Command Prompt** *checkout* the non-master branch intended for merging onto the **master** branch. *In this case we are using ```devBranch``` as the development branch*
+    - The goal of using this method of utilizing the **rebase** option is ensure a clean **master** branch git history. *Exampled above using the command ```git log --graph --decorate --oneline```*
+      - ```git checkout devBranch```
+      - ```git rebase master```
+      - ```git checkout master```
+      - ```git merge devBranch```
+
